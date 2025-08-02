@@ -1,0 +1,19 @@
+/* selector {
+propery:value;
+we call "css rule" for each property-value pair,
+propery: value;
+we separate/terminate each rule by a";"
+}*/
+/*example*/
+
+
+
+
+
+
+
+h1{
+    border: 2px solid yellow;
+    background-color: purple;
+    border-style: dotted;
+}

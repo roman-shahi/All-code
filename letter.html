@@ -1,0 +1,59 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Random Letter Generator</title>
+  <style>
+    body {
+      background-color: #f0f4f8;
+      font-family: 'Segoe UI', sans-serif;
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      justify-content: center;
+      height: 100vh;
+      margin: 0;
+    }
+    h1 {
+      color: #333;
+    }
+    #letter {
+      font-size: 120px;
+      margin: 40px 0;
+      color: #007acc;
+    }
+    button {
+      font-size: 24px;
+      padding: 10px 30px;
+      border: none;
+      border-radius: 8px;
+      background-color: #007acc;
+      color: white;
+      cursor: pointer;
+      transition: background-color 0.3s ease;
+    }
+    button:hover {
+      background-color: #005f99;
+    }
+  </style>
+</head>
+<body>
+
+  <h1>Letter Generator</h1>
+  <div id="letter">A</div>
+  <button onclick="generateLetter()">Generate Letter</button>
+
+  <script>
+    function generateLetter() {
+      const letters = "ABCDEFGHIJKLMNOPQRSTUVWXYZ";
+      const randomIndex = Math.floor(Math.random() * letters.length);
+      const randomLetter = letters[randomIndex];
+      document.getElementById("letter").innerText = randomLetter;
+    }
+
+    // Optional: Show a letter on first load
+    generateLetter();
+  </script>
+
+</body>
+</html>

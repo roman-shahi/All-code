@@ -1,0 +1,43 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <style>
+        button{
+            padding: 20px;
+            background-color: blueviolet;
+            border: 2px gray;
+        }
+        button:hover{
+            /* pseudo class selector*/
+            /* define style for state of element*/
+            background-color: aquamarine;
+            border-color: bisque;
+            color: black;
+        }
+        nav a:first-child{
+            color: blue;
+        }
+        nav a:last-child{
+            color: blueviolet;
+        }
+        nav a:nth-child(4) {
+            background-color: red;
+            color: #000;
+        }
+    </style>
+</head>
+<body>
+    <button>read more</button>
+    <nav>
+        <a href="#">home</a>
+        <a href="#">about us</a>
+        <a href="#">login</a>
+        <a href="#">register</a>
+        <a href="#">contact us</a>
+        <a href="#">last</a>
+    </nav>
+</body>
+</html>
